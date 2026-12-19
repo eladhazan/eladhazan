@@ -4,12 +4,16 @@ I’m a professor of computer science at Princeton University and director of [P
 
 [Homepage](https://www.ehazan.com/) · [Publications](https://scholar.google.com/citations?user=LnhCGNMAAAAJ&hl=en) · [Research group](https://www.minregret.com/) · [Teaching](https://www.ehazan.com/teaching/)
 
-## Research and software
+## Selected projects
 
-**AI alignment and safety.** [SepaRank](https://princeton-superalignment.github.io/separank/) asks models to design challenges for one another. In [AI Alignment via Incentives and Correction](https://arxiv.org/abs/2605.01643), we study how to reward a solver for getting answers right and an auditor for finding mistakes.
+### [LeanRegret](https://github.com/eladhazan/LeanRegret)
 
-**Online optimization.** [LeanOCO](https://github.com/eladhazan/LeanOCO) is the Lean 4 companion to my book, [*Introduction to Online Convex Optimization*](https://sites.google.com/view/intro-oco/). The [chapter index](https://github.com/eladhazan/LeanOCO/blob/main/docs/Book.md) connects the book’s results and algorithms to the formalization.
+LeanRegret is a Lean 4 library for optimization and online learning. It brings together machine-checked proofs from my two books, [*Introduction to Online Convex Optimization*](https://www.ehazan.com/oco/) and [*Optimization for Machine Learning*](https://www.ehazan.com/optml/). [Search the proofs](https://www.ehazan.com/LeanRegret/) or [contribute a result](https://github.com/eladhazan/LeanRegret/blob/main/CONTRIBUTING.md).
 
-**Spectral learning.** Our work on [spectral transformers](https://sites.google.com/view/gbrainprinceton/projects/spectral-transformers) brings ideas from dynamical systems to sequence modeling. [Flash STU](https://github.com/hazan-lab/flash-stu-2) implements spectral transform units in PyTorch.
+### [SepaRank](https://www.ehazan.com/separank/)
 
-**Learning and control.** [DeLuca](https://github.com/MinRegret/deluca) provides differentiable environments and algorithms for control. For the theory, see [*Introduction to Online Nonstochastic Control*](https://sites.google.com/view/online-nonstochastic-control/home).
+How can we rank AI systems once they outgrow human benchmarks? In SepaRank, models take turns posing and solving challenges. A model earns points for posing questions that divide the other solvers. [Read the paper](https://arxiv.org/abs/2607.07040) · [Explore the experiments](https://www.ehazan.com/separank/#experiments)
+
+### [AI Alignment via Incentives and Correction](https://arxiv.org/abs/2605.01643)
+
+A solver proposes an answer and an auditor looks for mistakes. Penalizing the solver more heavily can give the auditor less reason to check. We use mechanism design to adapt both agents’ rewards during training.
