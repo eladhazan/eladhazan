@@ -8,7 +8,13 @@ I’m a professor of computer science at Princeton University and director of [P
 
 ### [LeanRegret](https://github.com/eladhazan/LeanRegret)
 
-LeanRegret is a Lean 4 library for optimization and online learning. It brings together machine-checked proofs from my two books, [*Introduction to Online Convex Optimization*](https://www.ehazan.com/oco/) and [*Optimization for Machine Learning*](https://www.ehazan.com/optml/). [Search the proofs](https://www.ehazan.com/LeanRegret/) or [contribute a result](https://github.com/eladhazan/LeanRegret/blob/main/CONTRIBUTING.md).
+LeanRegret is a Lean 4 library for optimization, online learning and control. It includes machine-checked proofs and exercise solutions from three books.
+
+- [*Introduction to Online Convex Optimization*](https://www.ehazan.com/oco/)
+- [*Optimization for Machine Learning*](https://www.ehazan.com/optml/)
+- [*Introduction to Online Control*](https://www.ehazan.com/control/), with Karan Singh
+
+[Search the proofs](https://www.ehazan.com/LeanRegret/) or [contribute a result](https://github.com/eladhazan/LeanRegret/blob/main/CONTRIBUTING.md).
 
 ### [SepaRank](https://www.ehazan.com/separank/)
 
